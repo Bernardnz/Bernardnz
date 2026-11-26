@@ -1,8 +1,6 @@
 # Bernard Lynch
 
-Founder and author of the 11-Stage AI Visibility Lifecycle (v0.7).
-
-AI Visibility & Signal Mesh research.
+AI Visibility Architect. Author and owner of The 11-Stage AI Visibility Lifecycle.
 
 New Zealand.
 
@@ -10,36 +8,39 @@ New Zealand.
 
 ## Primary Work
 
-**The 11-Stage AI Visibility Lifecycle (v0.7)**  
-A structured observational framework describing how digital content becomes visible within AI discovery, comprehension, trust, and human exposure systems.
+**The 11-Stage AI Visibility Lifecycle — Website Discovery to AI Citations**  
+A framework that maps how AI systems discover, interpret, trust, show and cite websites, and for measuring and reporting AI visibility.
 
-Zenodo DOI:  
-https://doi.org/10.5281/zenodo.18460711
+Zenodo DOI (always the latest version):  
+https://doi.org/10.5281/zenodo.18460710
 
-Canonical source:  
+Website:  
 https://aivisibilityarchitects.com
 
-License: CC BY-NC-ND 4.0
+ORCID:  
+https://orcid.org/0009-0007-6170-7818
+
+Licence: CC BY-NC-ND 4.0
 
 ---
 
-## Framework Repository
+## Papers Repository
 
-The complete machine-readable framework specification is available here:
+The published papers, as deposited on Zenodo:
 
 https://github.com/Bernardnz/ai-visibility-lifecycle
 
-In the event of any discrepancy, the Zenodo publication remains the version of record.
+In the event of any discrepancy, the Zenodo record is the version of record.
 
 ---
 
 ## Research Areas
 
 - AI-mediated content discovery  
-- Trust formation in LLM ecosystems  
-- Infrastructure-based visibility measurement  
+- Trust formation in AI systems  
+- AI visibility measurement and reporting  
 - Canonical anchoring and authority modelling  
 
 ---
 
-*This profile documents ongoing work in AI visibility systems, measurement models, and structured authority frameworks.*
+*© 2026 Bernard Lynch. Licensed under CC BY-NC-ND 4.0.*
